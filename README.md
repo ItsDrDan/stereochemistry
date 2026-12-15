@@ -7,5 +7,6 @@ Study game for CHEM 3B stereochemistry: textbook Sections 3.2 (cis–trans), 5.5
 - Every molecule is generated in code and the answer is computed from the structure: chiral carbons by comparing all four groups, relationships by comparing every chiral carbon (drawings flipped left to right count as reversed). 400 generated relationship pairs were checked against RDKit with zero disagreements (Nov 5, 2026).
 - `ASSETS.md`: the art list (mascot Mira, logo, badges). Stand-ins show until the files exist.
 - Links: `?topic=find,relate` opens topics directly; `?mode=exam` opens Exam Practice.
+- v4.2 (2026-12-15): Desktop layout (1100 px and wider: laptops and desktops). The topic picker runs down the left and the play card sits beside it, so a question shows on the first screen (the card starts at about 300 px instead of 800 to 1,060). Skill Check Prep, "practice missed" and ?topic= links now scroll through the shared ddView helper, so they also move the page inside Canvas. Phones and tablets are unchanged.
 
 Game design and chemistry by ItsDrDan. Code written with AI assistance (Claude) and checked by the author. © ItsDrDan, all rights reserved; free to play, reuse by permission only (see LICENSE).
